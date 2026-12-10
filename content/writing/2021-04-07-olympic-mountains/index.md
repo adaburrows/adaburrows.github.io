@@ -98,7 +98,7 @@ I'd like to thank [Skyler Reed Corbett-Hecocta](https://skylerwrites.substack.co
 
 [Kinkade, M. D. (1997). Cowlitz (Salish) Place Names. Working Papers for the Thirty Second International Conference on Salish and Neighbouring Languages.](https://lingpapers.sites.olt.ubc.ca/files/2018/03/1997_Kinkade.pdf)
 
-[Klallam Word of the Day. [KWOTD1] (2018, June 30) x̣aykʷəyéʔč (http://goo.gl/Xy03q) 'mountain, mountain range'. The root here means 'backbone'. [Facebook status update]. Retrieved from https://www.facebook.com/KlallamWOTD/posts/10155885629067029](www.facebook.com/KlallamWOTD/posts/10155885629067029)
+[Klallam Word of the Day. [KWOTD1] (2018, June 30) x̣aykʷəyéʔč (http://goo.gl/Xy03q) 'mountain, mountain range'. The root here means 'backbone'. [Facebook status update]. Retrieved from https://www.facebook.com/KlallamWOTD/posts/10155885629067029](https://www.facebook.com/KlallamWOTD/posts/10155885629067029)
 
 [Klallam Word of the Day. [KWOTD2] (2017, November 8) sx̣ə́kʷaʔ (http://goo.gl/eSM9v) 'ribs, rib cage'. This can also refer to a serving of fish backbone. [Facebook status update]. Retrieved from https://www.facebook.com/KlallamWOTD/posts/10155292881132029](https://www.facebook.com/KlallamWOTD/posts/10155292881132029)
 
